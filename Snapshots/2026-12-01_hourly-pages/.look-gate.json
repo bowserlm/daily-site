@@ -1,0 +1,22 @@
+{
+  "_why": "Two static pages (index.html, privacy.html, style.css) served by GitHub Pages from the `release` branch (switched from main 2026-11-19, so the 15-minute backup push of main publishes nothing). SHIP = a push to release (`git push origin main:release`), which the gate guards as a release push of that commit. Look: render both pages at desktop width and at a TRUE 375 px (DevTools mobile emulation -- plain headless --screenshot lays out at 500 px and cuts text off), dark and light, and measure the text contrast.",
+  "ui": [
+    "index.html",
+    "privacy.html",
+    "style.css"
+  ],
+  "screens": [
+    {
+      "id": "home",
+      "what": "the home page at desktop width"
+    },
+    {
+      "id": "privacy",
+      "what": "the privacy policy page"
+    },
+    {
+      "id": "phone-width",
+      "what": "both pages at phone width (375 px)"
+    }
+  ]
+}

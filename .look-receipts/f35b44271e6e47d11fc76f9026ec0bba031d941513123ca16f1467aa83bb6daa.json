@@ -1,0 +1,89 @@
+{
+  "app": "DAILY-site",
+  "part": "app",
+  "ui_hash": "f35b44271e6e47d11fc76f9026ec0bba031d941513123ca16f1467aa83bb6daa",
+  "ui": [
+    "index.html",
+    "privacy.html",
+    "style.css",
+    "hourly/index.html",
+    "hourly/privacy.html"
+  ],
+  "files": {
+    "hourly/index.html": "922c1754527028f1dc880724df914e724db6b2379154bcf7cf3c86139bfd919b",
+    "hourly/privacy.html": "91dd7fed89dfd1f5e596f562eea02facad910b131564a41c799d0e516a024670",
+    "index.html": "94c87ccdc40ab82c527e93a397b8f97bc62ddc9fe18cade73914be499d81d0eb",
+    "privacy.html": "cc53d5ed9580c25e0ba0b68573f81152dfba3daac59c0d29c49e3287ce0b5df0",
+    "style.css": "b45333c7482270cdf590b9beb2f4c8ef61ad5245d4fcbe9d20d44f169d1e3d8c"
+  },
+  "signed_at": "2026-12-01T17:23:33-0500",
+  "machine": "dustins-macbook-air.tailc73ec.ts.net",
+  "screens": [
+    {
+      "id": "home",
+      "what": "the home page at desktop width",
+      "seen": "DAILY home page unchanged in this change; the HOURLY pages share its style.css, which did not change (its own receipt 797d4858 covered it)."
+    },
+    {
+      "id": "privacy",
+      "what": "the privacy policy page",
+      "seen": "DAILY privacy page unchanged, as above."
+    },
+    {
+      "id": "phone-width",
+      "what": "both pages at phone width (375 px)",
+      "seen": "HOURLY home + privacy at a true 375 px (mobile emulation): scrollWidth 375 = innerWidth on both, no sideways scroll; privacy runs whole to the Contact line and the HOURLY back link (scrollHeight 1930)."
+    },
+    {
+      "id": "hourly",
+      "what": "the HOURLY home and privacy pages, desktop and 375 px, dark and light",
+      "seen": "HOURLY home at 1280 dark and light: heading, the two paragraphs (Calendar bold), muted maker line with the email link, rule, Privacy policy link. HOURLY privacy at 1280 light and dark: heading, muted date line, The short version / Your account / Your time data / Google Calendar (one bullet, the Limited Use line with its link, Disconnect + myaccount link) / Contact, back link. Contrast from the tokens: dark text 16.93:1, muted 5.42:1; light text 17.0:1, muted 5.28:1. Claim checked: CSV export exists (HOURLY src/Settings.tsx:43)."
+    }
+  ],
+  "anomalies": "none",
+  "notes": "home: DAILY home page unchanged in this change; the HOURLY pages share its style.css, which did not change (its own receipt 797d4858 covered it).\nprivacy: DAILY privacy page unchanged, as above.\nphone-width: HOURLY home + privacy at a true 375 px (mobile emulation): scrollWidth 375 = innerWidth on both, no sideways scroll; privacy runs whole to the Contact line and the HOURLY back link (scrollHeight 1930).\nhourly: HOURLY home at 1280 dark and light: heading, the two paragraphs (Calendar bold), muted maker line with the email link, rule, Privacy policy link. HOURLY privacy at 1280 light and dark: heading, muted date line, The short version / Your account / Your time data / Google Calendar (one bullet, the Limited Use line with its link, Disconnect + myaccount link) / Contact, back link. Contrast from the tokens: dark text 16.93:1, muted 5.42:1; light text 17.0:1, muted 5.28:1. Claim checked: CSV export exists (HOURLY src/Settings.tsx:43).\nanomalies: none\n",
+  "shots": [
+    {
+      "name": "shot1.jpg",
+      "sha256": "ea97254c709041c62b8449fab5f1f4a98d1d0927ca18c711ded5cfb4b7dbe6b7",
+      "bytes": 9060,
+      "mtime": "2026-12-01T17:23:01"
+    },
+    {
+      "name": "shot2.jpg",
+      "sha256": "f637d03b74283364b070546b30aef6b80c9035f4cd6884c56af2a37c5895f6f8",
+      "bytes": 11109,
+      "mtime": "2026-12-01T17:23:01"
+    },
+    {
+      "name": "shot3.jpg",
+      "sha256": "9313aad6c280334623e3c7a651d2c5610f72ecc6c7462758cdb8fd499d5fc7ff",
+      "bytes": 25475,
+      "mtime": "2026-12-01T17:23:01"
+    },
+    {
+      "name": "shot4.jpg",
+      "sha256": "48861e87dc252adabb4e6888f2a2fd89fd323af349ff2c38b605ced274c3144d",
+      "bytes": 25416,
+      "mtime": "2026-12-01T17:23:01"
+    },
+    {
+      "name": "shot5.jpg",
+      "sha256": "5dd59f0ce9b73a28612a92fa088e0e0e335cc77a52a4eaba2acd828de345b168",
+      "bytes": 89639,
+      "mtime": "2026-12-01T17:23:01"
+    },
+    {
+      "name": "shot6.jpg",
+      "sha256": "f04e66b7bb49886012a01f1df2cad9094e112d532e39a1e0f44e1a10c58f6666",
+      "bytes": 54216,
+      "mtime": "2026-12-01T17:23:01"
+    },
+    {
+      "name": "shot7.jpg",
+      "sha256": "6eb36b6d480fbbf26692b32a1105a1009d6c4fd8488ba9afd2be15a6a2b59aaa",
+      "bytes": 30254,
+      "mtime": "2026-12-01T17:23:01"
+    }
+  ]
+}

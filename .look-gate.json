@@ -3,7 +3,9 @@
   "ui": [
     "index.html",
     "privacy.html",
-    "style.css"
+    "style.css",
+    "hourly/index.html",
+    "hourly/privacy.html"
   ],
   "screens": [
     {
@@ -17,6 +19,10 @@
     {
       "id": "phone-width",
       "what": "both pages at phone width (375 px)"
+    },
+    {
+      "id": "hourly",
+      "what": "the HOURLY home and privacy pages, desktop and 375 px, dark and light"
     }
   ]
 }
